@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/Nexora-learn.png" width="140" alt="Nexora Logo" style="border-radius: 18px;"/>
+<img src="./assets/nexora-banner.jpeg" width="650" alt="Nexora Banner" width="140" alt="Nexora Logo" style="border-radius: 18px;"/>
 
 # N E X O R A
 
