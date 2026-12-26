@@ -1,19 +1,15 @@
-
 <div align="center">
 
-<img src="./assets/nexora-banner.jpeg" width="650" alt="Nexora Banner" width="650" alt="Nexora Logo" style="border-radius: 18px;"/>
+<img src="./assets/nexora-banner.jpeg" width="650" alt="Nexora Banner"/>
 
-# N E X O R A
+### Engineering the Future of Intelligent Education
 
-### Aspire. Learn. Achieve.
+<p>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-111827?style=flat" alt="AI"/>
+<img src="https://img.shields.io/badge/Education%20Technology-4338CA?style=flat" alt="EdTech"/>
+<img src="https://img.shields.io/badge/Innovation-6D28D9?style=flat" alt="Innovation"/>
+</p>
 
-**Engineering the Future of Intelligent Education**
-
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-111827?style=flat)
-
-![Education Technology](https://img.shields.io/badge/Education%20Technology-4338CA?style=flat)
-
-![Innovation](https://img.shields.io/badge/Innovation-6D28D9?style=flat)
 </div>
 
 ---
